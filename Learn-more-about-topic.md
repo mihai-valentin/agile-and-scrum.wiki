@@ -9,6 +9,7 @@
 5. [Где Agile ужасен, особенно Scrum](https://habr.com/ru/post/430890)
 6. [Scrum Inc](https://www.scruminc.com)
 7. [Scrum Trek - Scrum Glossary](https://scrumtrek.ru/blog/agile-scrum/scrum-glossary)
+8. [Антипаттерны Agile-команд](https://scrumtrek.ru/blog/agile-scrum/2986/antipatterny-agile-komand)
 
 ## Video sources
 
